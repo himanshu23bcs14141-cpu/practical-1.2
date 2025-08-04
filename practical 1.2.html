@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Banking UI</title>
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f0f4f8;
+            font-family: Arial, sans-serif;
+        }
+        .bank {
+            background: #c1ebeb;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #0001;
+            padding: 2rem 1.5rem;
+            width: 100%;
+            max-width: 320px;
+            text-align: center;
+        }
+        .balance {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+        .actions {
+            display: flex;
+            gap: 1rem;
+        }
+        .actions button {
+            flex: 1;
+            padding: 0.7rem 0;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            color: #222;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .actions button.deposit {
+            background: #66c169; /* Green */
+        }
+        .actions button.withdraw {
+            background: #f4574c; /* Red */
+        }
+        .actions button.deposit:hover {
+            background: #45a049; /* Darker green */
+        }
+        .actions button.withdraw:hover {
+            background: #e53935; /* Darker red */
+        }
+        @media (max-width: 500px) {
+            .bank {
+                padding: 1rem 0.3rem;
+                max-width: 95vw;
+            }
+            .balance {
+                font-size: 1.1rem;
+            }
+            .actions {
+                flex-direction: column;
+                gap: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bank">
+        <div class="balance">Balance: $5,000.00</div>
+        <div class="actions">
+            <button class="deposit">Deposit</button>
+            <button class="withdraw">Withdraw</button>
+        </div>
+    </div>
+</body>
+</html>
